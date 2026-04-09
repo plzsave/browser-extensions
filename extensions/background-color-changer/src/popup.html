@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Background Color Changer</title>
+    <style>
+      body {
+        width: 200px;
+        padding: 12px;
+        font-family: sans-serif;
+      }
+      h2 {
+        font-size: 14px;
+        margin: 0 0 10px;
+      }
+      .colors {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+      }
+      button {
+        height: 36px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      button:hover {
+        opacity: 0.8;
+      }
+      #reset {
+        margin-top: 10px;
+        width: 100%;
+        background: #eee;
+        height: 32px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>背景色を変更</h2>
+    <div class="colors">
+      <button data-color="#ffadad" style="background:#ffadad"></button>
+      <button data-color="#ffd6a5" style="background:#ffd6a5"></button>
+      <button data-color="#fdffb6" style="background:#fdffb6"></button>
+      <button data-color="#caffbf" style="background:#caffbf"></button>
+      <button data-color="#9bf6ff" style="background:#9bf6ff"></button>
+      <button data-color="#a0c4ff" style="background:#a0c4ff"></button>
+    </div>
+    <button id="reset">リセット</button>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "background-color-changer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build"
+  }
+}
