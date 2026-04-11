@@ -32,6 +32,8 @@ importers:
 
   extensions/background-color-changer: {}
 
+  extensions/link-lister: {}
+
   extensions/new-tab: {}
 
 packages:

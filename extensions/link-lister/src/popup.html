@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Link Lister</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        width: 360px;
+        height: 520px;
+        display: flex;
+        flex-direction: column;
+        font-family: sans-serif;
+        font-size: 13px;
+        overflow: hidden;
+      }
+      header {
+        padding: 10px 12px;
+        background: #1a1a2e;
+        color: #eee;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-shrink: 0;
+      }
+      header h1 {
+        font-size: 14px;
+        font-weight: 500;
+      }
+      #count {
+        font-size: 12px;
+        opacity: 0.7;
+      }
+      #search-area {
+        padding: 8px 12px;
+        border-bottom: 1px solid #ddd;
+        flex-shrink: 0;
+      }
+      #search {
+        width: 100%;
+        padding: 6px 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 13px;
+        outline: none;
+      }
+      #search:focus {
+        border-color: #1a73e8;
+      }
+      #list {
+        overflow-y: scroll;
+        flex: 1;
+        will-change: transform;
+      }
+      .link-item {
+        height: 52px;
+        padding: 8px 12px;
+        border-bottom: 1px solid #eee;
+        overflow: hidden;
+      }
+      .link-text {
+        font-weight: 500;
+        color: #333;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .link-url {
+        margin-top: 2px;
+        color: #1a73e8;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        cursor: pointer;
+        text-decoration: none;
+        font-size: 11px;
+      }
+      .link-url:hover {
+        text-decoration: underline;
+      }
+      #empty {
+        padding: 24px;
+        text-align: center;
+        color: #999;
+      }
+      #pagination {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px 12px;
+        border-top: 1px solid #ddd;
+        flex-shrink: 0;
+      }
+      #pagination button {
+        padding: 4px 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        background: #fff;
+        cursor: pointer;
+        font-size: 12px;
+      }
+      #pagination button:disabled {
+        opacity: 0.4;
+        cursor: default;
+      }
+      #page-info {
+        font-size: 12px;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Link Lister</h1>
+      <span id="count"></span>
+    </header>
+    <div id="search-area">
+      <input id="search" type="text" placeholder="URLまたはテキストで絞り込み..." />
+    </div>
+    <div id="list"></div>
+    <div id="pagination">
+      <button id="prev">← 前</button>
+      <span id="page-info"></span>
+      <button id="next">次 →</button>
+    </div>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>
