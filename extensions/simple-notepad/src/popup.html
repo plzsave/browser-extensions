@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Notepad</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        width: 320px;
+        height: 360px;
+        display: flex;
+        flex-direction: column;
+        font-family: sans-serif;
+        font-size: 13px;
+      }
+      header {
+        padding: 10px 12px;
+        background: #1a1a2e;
+        color: #eee;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-shrink: 0;
+      }
+      header h1 {
+        font-size: 14px;
+        font-weight: 500;
+      }
+      #status {
+        font-size: 11px;
+        opacity: 0.7;
+      }
+      textarea {
+        flex: 1;
+        padding: 10px 12px;
+        border: none;
+        resize: none;
+        font-size: 13px;
+        line-height: 1.6;
+        outline: none;
+        color: #333;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Simple Notepad</h1>
+      <span id="status"></span>
+    </header>
+    <textarea id="note" placeholder="メモを入力..."></textarea>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>

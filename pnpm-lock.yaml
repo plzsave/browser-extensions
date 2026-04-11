@@ -36,6 +36,8 @@ importers:
 
   extensions/new-tab: {}
 
+  extensions/simple-notepad: {}
+
 packages:
 
   '@babel/code-frame@7.29.0':

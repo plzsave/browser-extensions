@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Simple Notepad",
+  "version": "1.0.0",
+  "description": "A simple notepad that syncs across devices.",
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "Simple Notepad"
+  },
+  "permissions": ["storage"]
+}
